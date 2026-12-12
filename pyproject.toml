@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-liveportraitkj-offline"
+description = "Offline-ready, memory-guarded repackaging of ComfyUI-LivePortraitKJ with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
+version = "1.1.1"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/comfyui-liveportraitkj-offline"
+Upstream = "https://github.com/kijai/ComfyUI-LivePortraitKJ"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "ComfyUI-LivePortraitKJ (Offline)"
+Icon = ""
