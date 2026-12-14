@@ -1,4 +1,4 @@
-# ComfyUI-LivePortraitKJ · 接线图册
+# LivePortraitKJ · 接线图册
 
 [返回节点索引](../readme.md#catalog)
 
@@ -20,15 +20,7 @@
 
 工作流标识 `DownloadAndLoadLivePortraitModels`　·　菜单 `LivePortrait`
 
-```mermaid
-flowchart LR
-    N["(Down)Load LivePortraitModels"]
-    B["precision · COMBO<br/>mode · COMBO"] -->|可选| N
-    N -->|输出| Z["live_portrait_pipe · LIVEPORTRAITPIPE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![(Down)Load LivePortraitModels · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -42,17 +34,7 @@ flowchart LR
 
 工作流标识 `LivePortraitComposite`　·　菜单 `LivePortrait`
 
-```mermaid
-flowchart LR
-    N["LivePortrait Composite"]
-    A["source_image · IMAGE<br/>cropped_image · IMAGE<br/>liveportrait_out · LP_OUT"] -->|必填| N
-    B["mask · MASK"] -->|可选| N
-    N -->|输出| Z["full_images · IMAGE<br/>mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LivePortrait Composite · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -69,15 +51,7 @@ flowchart LR
 
 工作流标识 `LivePortraitCropper`　·　菜单 `LivePortrait`
 
-```mermaid
-flowchart LR
-    N["LivePortrait Cropper"]
-    A["pipeline · LIVEPORTRAITPIPE<br/>cropper · LPCROPPER<br/>source_image · IMAGE<br/>dsize · INT<br/>另有 6 项"] -->|必填| N
-    N -->|输出| Z["cropped_image · IMAGE<br/>crop_info · CROPINFO"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LivePortrait Cropper · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -100,15 +74,7 @@ flowchart LR
 
 工作流标识 `KeypointsToImage`　·　菜单 `LivePortrait`
 
-```mermaid
-flowchart LR
-    N["LivePortrait KeypointsToImage"]
-    A["crop_info · CROPINFO<br/>draw_lines · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["keypoints_image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LivePortrait KeypointsToImage · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -122,15 +88,7 @@ flowchart LR
 
 工作流标识 `LivePortraitLoadFaceAlignmentCropper`　·　菜单 `LivePortrait`
 
-```mermaid
-flowchart LR
-    N["LivePortrait Load FaceAlignmentCropper"]
-    A["face_detector · COMBO<br/>landmarkrunner_device · COMBO<br/>face_detector_device · COMBO<br/>face_detector_dtype · COMBO<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["cropper · LPCROPPER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LivePortrait Load FaceAlignmentCropper · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -147,17 +105,7 @@ flowchart LR
 
 工作流标识 `LivePortraitLoadCropper`　·　菜单 `LivePortrait`
 
-```mermaid
-flowchart LR
-    N["LivePortrait Load InsightFaceCropper"]
-    A["onnx_device · COMBO<br/>keep_model_loaded · BOOLEAN"] -->|必填| N
-    B["detection_threshold · FLOAT"] -->|可选| N
-    N -->|输出| Z["cropper · LPCROPPER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LivePortrait Load InsightFaceCropper · 接线图](art/node-006.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -172,15 +120,7 @@ flowchart LR
 
 工作流标识 `LivePortraitLoadMediaPipeCropper`　·　菜单 `LivePortrait`
 
-```mermaid
-flowchart LR
-    N["LivePortrait Load MediaPipeCropper"]
-    A["landmarkrunner_onnx_device · COMBO<br/>keep_model_loaded · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["cropper · LPCROPPER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LivePortrait Load MediaPipeCropper · 接线图](art/node-007.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -194,17 +134,7 @@ flowchart LR
 
 工作流标识 `LivePortraitProcess`　·　菜单 `LivePortrait`
 
-```mermaid
-flowchart LR
-    N["LivePortrait Process"]
-    A["pipeline · LIVEPORTRAITPIPE<br/>crop_info · CROPINFO<br/>source_image · IMAGE<br/>driving_images · IMAGE<br/>另有 7 项"] -->|必填| N
-    B["opt_retargeting_info · RETARGETINGINFO<br/>expression_friendly · BOOLEAN<br/>expression_friendly_multiplier · FLOAT"] -->|可选| N
-    N -->|输出| Z["cropped_image · IMAGE<br/>output · LP_OUT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LivePortrait Process · 接线图](art/node-008.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -231,15 +161,7 @@ flowchart LR
 
 工作流标识 `LivePortraitRetargeting`　·　菜单 `LivePortrait`
 
-```mermaid
-flowchart LR
-    N["LivePortrait Retargeting"]
-    A["driving_crop_info · CROPINFO<br/>eye_retargeting · BOOLEAN<br/>eyes_retargeting_multiplier · FLOAT<br/>lip_retargeting · BOOLEAN<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["retargeting_info · RETARGETINGINFO"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LivePortrait Retargeting · 接线图](art/node-009.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

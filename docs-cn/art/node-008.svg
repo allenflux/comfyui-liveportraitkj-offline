@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="568" viewBox="0 0 960 568" role="img" aria-labelledby="node-008-title node-008-desc" id="node-008-root">
+<title id="node-008-title">LivePortrait Process</title>
+<desc id="node-008-desc">LivePortrait Process 接收 11 项必填和 3 项可选输入，提供 2 个输出端口。</desc>
+<defs>
+      <style>#node-008-root .diagram-container { width:100%;overflow-x:auto }
+      @media print {
+#node-008-root .diagram-container { overflow-x:visible }
+}
+      @media (prefers-color-scheme: dark) {
+#node-008-root [fill="#f4f7fb"] { fill:#1b2436 }
+      #node-008-root [stroke="#f4f7fb"] { stroke:#1b2436 }
+      #node-008-root [fill="#1a2744"] { fill:#f4f7fb }
+      #node-008-root [fill="#1b4f9c"] { fill:#7eb3f0 }
+      #node-008-root [stroke="#1b4f9c"] { stroke:#7eb3f0 }
+      #node-008-root [fill="#3d4f72"] { fill:#b7c3d4 }
+      #node-008-root [stroke="#3d4f72"] { stroke:#b7c3d4 }
+      #node-008-root [fill="#4a6285"] { fill:#8fa0b8 }
+      #node-008-root [stroke="#4a6285"] { stroke:#8fa0b8 }
+}</style><marker id="node-008-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#3d4f72"/></marker><marker id="node-008-arrow-accent" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#1b4f9c"/></marker><marker id="node-008-arrow-link" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#1b4f9c"/></marker></defs>
+<rect width="100%" height="100%" fill="#f4f7fb" rx="6"/>
+<path d="M308 158H326Q334 158 334 166V256Q334 264 342 264H360" fill="none" stroke="#3d4f72" stroke-width="1.6" opacity="1" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#node-008-arrow)"/>
+<path d="M308 412H326Q334 412 334 404V312Q334 304 342 304H360" fill="none" stroke="#3d4f72" stroke-width="1.6" opacity="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" marker-end="url(#node-008-arrow)"/>
+<path d="M600 284H652" fill="none" stroke="#3d4f72" stroke-width="1.6" opacity="1" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#node-008-arrow)"/>
+<rect x="40" y="40" width="268" height="236" fill="#f4f7fb" stroke="#4a6285" stroke-width="1" rx="6" />
+<text x="56" y="69" text-anchor="start" font-family="'Geist',-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-weight="600" font-size="16" letter-spacing="0" fill="#3d4f72" >必填输入</text>
+<text x="292" y="69" text-anchor="end" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="550" font-size="15" letter-spacing="0" fill="#3d4f72" >11</text>
+<path d="M40 84h268" fill="none" stroke="#4a6285" stroke-width="1" opacity="0.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="56" y="109" text-anchor="start" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#1a2744" >pipeline</text>
+<text x="56" y="129" text-anchor="start" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#3d4f72" >LIVEPORTRAITPIPE</text>
+<path d="M56 140h236" fill="none" stroke="#4a6285" stroke-width="1" opacity="0.17" stroke-linejoin="round" stroke-linecap="round" />
+<text x="56" y="161" text-anchor="start" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#1a2744" >crop_info</text>
+<text x="292" y="161" text-anchor="end" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#3d4f72" >CROPINFO</text>
+<path d="M56 172h236" fill="none" stroke="#4a6285" stroke-width="1" opacity="0.17" stroke-linejoin="round" stroke-linecap="round" />
+<text x="56" y="193" text-anchor="start" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#1a2744" >source_image</text>
+<text x="292" y="193" text-anchor="end" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#3d4f72" >IMAGE</text>
+<path d="M56 204h236" fill="none" stroke="#4a6285" stroke-width="1" opacity="0.17" stroke-linejoin="round" stroke-linecap="round" />
+<text x="56" y="225" text-anchor="start" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#1a2744" >driving_images</text>
+<text x="292" y="225" text-anchor="end" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#3d4f72" >IMAGE</text>
+<text x="56" y="257" text-anchor="start" font-family="'Geist',-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-weight="500" font-size="14" letter-spacing="0" fill="#4a6285" >另有 7 项，详见下表</text>
+<rect x="40" y="296" width="268" height="232" fill="#f4f7fb" stroke="#4a6285" stroke-width="1" rx="6" />
+<text x="56" y="325" text-anchor="start" font-family="'Geist',-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-weight="600" font-size="16" letter-spacing="0" fill="#3d4f72" >可选输入</text>
+<text x="292" y="325" text-anchor="end" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="550" font-size="15" letter-spacing="0" fill="#3d4f72" >3</text>
+<path d="M40 340h268" fill="none" stroke="#4a6285" stroke-width="1" opacity="0.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="56" y="365" text-anchor="start" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#1a2744" >opt_retargeting_info</text>
+<text x="56" y="385" text-anchor="start" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#3d4f72" >RETARGETINGINFO</text>
+<path d="M56 396h236" fill="none" stroke="#4a6285" stroke-width="1" opacity="0.17" stroke-linejoin="round" stroke-linecap="round" />
+<text x="56" y="417" text-anchor="start" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#1a2744" >expression_friendly</text>
+<text x="56" y="437" text-anchor="start" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#3d4f72" >BOOLEAN</text>
+<path d="M56 448h236" fill="none" stroke="#4a6285" stroke-width="1" opacity="0.17" stroke-linejoin="round" stroke-linecap="round" />
+<text x="56" y="469" text-anchor="start" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#1a2744" >expression_friendly_</text>
+<text x="56" y="489" text-anchor="start" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#1a2744" >multiplier</text>
+<text x="56" y="509" text-anchor="start" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#3d4f72" >FLOAT</text>
+<rect x="652" y="224" width="268" height="120" fill="#f4f7fb" stroke="#4a6285" stroke-width="1" rx="6" />
+<text x="668" y="253" text-anchor="start" font-family="'Geist',-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-weight="600" font-size="16" letter-spacing="0" fill="#3d4f72" >输出端口</text>
+<text x="904" y="253" text-anchor="end" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="550" font-size="15" letter-spacing="0" fill="#3d4f72" >2</text>
+<path d="M652 268h268" fill="none" stroke="#4a6285" stroke-width="1" opacity="0.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="668" y="293" text-anchor="start" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#1a2744" >cropped_image</text>
+<text x="904" y="293" text-anchor="end" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#3d4f72" >IMAGE</text>
+<path d="M668 304h236" fill="none" stroke="#4a6285" stroke-width="1" opacity="0.17" stroke-linejoin="round" stroke-linecap="round" />
+<text x="668" y="325" text-anchor="start" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#1a2744" >output</text>
+<text x="904" y="325" text-anchor="end" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#3d4f72" >LP_OUT</text>
+<rect x="360" y="224" width="240" height="120" fill="#1b4f9c" stroke="none" stroke-width="1" rx="6" />
+<text x="480" y="254" text-anchor="middle" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="13" letter-spacing="1.2" fill="#f4f7fb" >COMFYUI  /  NODE</text>
+<text x="480" y="288" text-anchor="middle" font-family="'Geist',-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-weight="600" font-size="18" letter-spacing="0" fill="#f4f7fb" >LivePortrait Process</text>
+</svg>
